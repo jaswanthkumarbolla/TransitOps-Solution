@@ -1,0 +1,6 @@
+{
+  "name": "TransitOps",
+  "description": "Full-stack transport operations platform for fleet management, dispatches, maintenance, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
